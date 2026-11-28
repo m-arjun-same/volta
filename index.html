@@ -13,7 +13,7 @@ h2{font-size:clamp(38px,5.2vw,76px);line-height:.98;letter-spacing:-.035em;font-
 h2 .g{color:var(--grey)}
 .serif{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400}
 /* HERO — clean, like the reference: one headline, one athlete band, three small labels, one small card */
-.hero{position:relative;border-radius:0 0 28px 28px;overflow:hidden;background:radial-gradient(130% 130% at 72% -10%,#2f6bff 0%,#0a38c8 52%,#062a8f 100%);color:#fff;height:100svh;min-height:640px;container-type:inline-size}
+.hero{position:relative;border-radius:0 0 28px 28px;overflow:hidden;background:#0439c3;color:#fff;height:100svh;min-height:640px;container-type:inline-size}
 nav{display:flex;align-items:center;justify-content:space-between;padding:22px 30px;position:relative;z-index:6}
 .logo{font-weight:800;letter-spacing:.05em;font-size:19px;display:flex;gap:9px;align-items:center}
 .logo i{font-style:normal;background:#f5b921;color:#111;border-radius:7px;padding:2px 7px;font-size:15px}
@@ -23,10 +23,9 @@ nav .links a:hover{opacity:.6}
 .pill{background:#fff;color:#111;border-radius:999px;padding:11px 22px;font-weight:600;font-size:14px;border:0;cursor:pointer;display:inline-block}
 .burger{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.25);color:#fff;font-size:16px;cursor:pointer}
 .hero h1{font-size:9.1cqw;line-height:.88;letter-spacing:-.015em;font-weight:800;text-align:center;margin-top:3.5vh;position:relative;z-index:1;background:linear-gradient(180deg,#ffffff 25%,rgba(255,255,255,.28));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
-.hero-img{position:absolute;z-index:2;left:0;right:0;top:11%;height:60%;-webkit-mask-image:linear-gradient(180deg,transparent,#000 3%,#000 90%,transparent);mask-image:linear-gradient(180deg,transparent,#000 3%,#000 90%,transparent)}
-.hero-img img{filter:saturate(.3) contrast(1.06) brightness(1.02)}
-.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,56,200,.34),rgba(6,42,143,.18));mix-blend-mode:multiply}
-.hero-meta{position:absolute;z-index:3;top:24%;font-size:12px;line-height:1.55;font-weight:500}
+.hero-img{position:absolute;z-index:2;left:0;right:0;top:15%;height:66%}
+.hero-img img{object-position:center 42%}
+.hero-meta{position:absolute;z-index:3;top:30%;font-size:12px;line-height:1.55;font-weight:500}
 .hm-l{left:30px}.hm-c{left:37%}.hm-r{right:30px;text-align:left}
 .hero-tag{position:absolute;z-index:3;left:50%;transform:translateX(-50%);bottom:5.5%;text-align:center;font-size:clamp(21px,2.4vw,33px);line-height:1.1;letter-spacing:-.02em}
 .hero-card{position:absolute;z-index:3;right:26px;bottom:4.5%;background:rgba(38,102,255,.5);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:15px;display:flex;gap:14px;width:302px}
@@ -131,7 +130,7 @@ footer .logo{color:#111}
 @media(max-width:860px){
  nav .links{display:none}.hero{min-height:600px}
  .hero h1{margin-top:5vh}
- .hero-img{top:17%;height:52%}.hm-c{display:none}.hm-l{left:16px}.hm-r{right:16px}.hero-meta{top:26%}
+ .hero-img{top:21%;height:58%}.hm-c{display:none}.hm-l{left:16px}.hm-r{right:16px}.hero-meta{top:32%}
  .hero-tag{bottom:17%;width:92%}
  .hero-card{left:14px;right:14px;width:auto;bottom:3.5%}
  .about{grid-template-columns:1fr;padding:18px}.about-img{min-height:300px}
@@ -149,7 +148,7 @@ footer .logo{color:#111}
    <div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#coaches">Coaches</a><a href="#facilities">Facilities</a><a href="#membership">Membership</a></div>
    <div class="nav-r"><a class="pill" href="https://wa.me/919032506369?text=Hi%20A1%20Fitness%2C%20I%20want%20a%20free%20trial%20day" target="_blank" rel="noopener">Free Trial</a><button class="burger" aria-label="Menu">☰</button></div></nav>
   <h1 id="heroH">BUILD STRONGER</h1>
-  <div class="hero-img" id="heroImg"><img src="assets/img/hero-wide.jpg" alt="Athlete training with battle ropes at A1 Fitness"></div>
+  <div class="hero-img" id="heroImg"><img src="assets/img/hero-3d.webp" alt="Athlete in a dumbbell push-up row at A1 Fitness"></div>
   <div class="hero-meta hm-l">Batches<br>5–11 AM · 4–10 PM</div>
   <div class="hero-meta hm-c">Strength · Cardio<br>Personal Training</div>
   <div class="hero-meta hm-r">First Day<br>Free</div>
